@@ -29,7 +29,3 @@ Moro, S., Rita, P., & Vala, B. (2016). [Facebook Metrics](https://doi.org/10.244
 
 The source covers a sample of posts from one brand in 2014. This workbook adds derived metrics, a promotion lookup, summaries and visualizations to the source data.
 
-
-## Dashboard Preview
-
-![Excel dashboard showing interaction rates by post format](dashboard.png)
