@@ -1,5 +1,3 @@
-# facebook-performance-dashboard-excel
-Excel dashboard analyzing interaction rates across 500 Facebook posts.
 # Facebook Post Performance Dashboard | Excel
 
 This project analyzes 500 Facebook posts from a cosmetics brand to compare interaction rates across post formats and examine how organic and promoted photos performed in the sample.
