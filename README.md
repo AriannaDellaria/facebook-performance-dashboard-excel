@@ -28,3 +28,8 @@ Photos met the 3% threshold most often, with 171 of 426 posts (40.14%). Among ph
 Moro, S., Rita, P., & Vala, B. (2016). [Facebook Metrics](https://doi.org/10.24432/C5QK55). UCI Machine Learning Repository. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The source covers a sample of posts from one brand in 2014. This workbook adds derived metrics, a promotion lookup, summaries and visualizations to the source data.
+
+
+## Dashboard Preview
+
+![Excel dashboard showing interaction rates by post format](dashboard.png)
